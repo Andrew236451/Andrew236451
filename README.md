@@ -1,8 +1,9 @@
 <h1 align="center">👋 Hey there, I'm Andrew!</h1>
 
-<h3 align="center">💻 Tech Founder | Web Developer | Designer | Student </h3> 
+<h3 align="center">💻 Tech Founder | Rust Developer | Web Developer | Designer | Student </h3> 
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white"/>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
   <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
@@ -12,14 +13,21 @@
 ---
 
 ### 🌟 About Me
-I'm **Andrew**, a passionate student, **web developer, designer, and the founder of [ticly](https://www.ticly.it)**, a tech company focused on creating innovative digital solutions. I love creating digital experiences that blend creativity and technology.  
-I also collaborate with my friend **Lori** on several exciting projects and study at Marconi Rovereto school.
+I'm **Andrew**, a passionate student, **developer, designer, and the founder of [ticly](https://www.ticly.it)**, a tech company focused on creating innovative digital solutions. I love creating digital experiences that blend creativity and technology.  
+**ticly** has teamed up with **just** to form **just x ticly** — a partnership between two companies that remain independent.  
+I'm currently working with **[Matthias Peterlini](https://github.com/matthias-peterlini)** and study at Marconi Rovereto school.
+
+---
+
+### 🦀 Featured Project: JustOS
+> **JustOS** is my main project, **written entirely in Rust** 🦀 — built from the ground up with a focus on performance, safety and reliability.
 
 ---
 
 ### 🚀 Current Projects
+- 🦀 **JustOS** → My flagship project, written 100% in Rust.
 - 🏢 **[ticly](https://www.ticly.it)** → Founder & Developer at my tech company.
-- ⛏️ **[nexus](https://nexusmc.online)** → Currently building and developing a custom Minecraft server experience.
+- 🤝 **just x ticly** → Partnership between **just** and **ticly**, two separate companies working together.
 - 🎥 **YouTube Channel** → Content focused on **gaming**.
 
 ---
@@ -38,17 +46,20 @@ I also collaborate with my friend **Lori** on several exciting projects and stud
 |------|---------------|
 | 🌐 **Front-end** | React, HTML, CSS, JavaScript |
 | 📱 **Mobile** | Flutter |
+| 🦀 **Systems** | Rust |
 | ⚙️ **Back-end** | PHP, MySQL |
 | 🎨 **Design** | Figma, UI/UX |
 | 🤝 **Collaboration** | Git, GitHub, Teamwork |
 | 💼 **Business** | Tech Entrepreneurship, Project Management |
 
 ---
+
 ### 🟣 Discord
- ![](https://discord.c99.nl/widget/theme-3/1323404156513423440.png)
+![Discord status](https://discord.c99.nl/widget/theme-3/1323404156513423440.png)
+
 ---
 ### 🎧 Goals
-> Keep improving as a developer, designer, and entrepreneur. Learning something new every day to build projects and grow **ticly**, bringing ideas to life through **creativity and technology**.
+> Keep improving as a developer, designer, and entrepreneur. Learning something new every day to build projects and grow **ticly** and **JustOS**, bringing ideas to life through **creativity and technology**.
 
 ---
 
