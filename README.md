@@ -14,20 +14,20 @@
 
 ### 🌟 About Me
 I'm **Andrew**, a passionate student, **developer, designer, and the founder of [ticly](https://www.ticly.it)**, a tech company focused on creating innovative digital solutions. I love creating digital experiences that blend creativity and technology.  
-**ticly** has teamed up with **just** to form **just x ticly** — a partnership between two companies that remain independent.  
+**ticly** has teamed up with **[just](https://justapps.it)** to form **just x ticly** — a partnership between two companies that remain independent.  
 I'm currently working with **[Matthias Peterlini](https://github.com/matthias-peterlini)** and study at Marconi Rovereto school.
 
 ---
 
 ### 🦀 Featured Project: JustOS
-> **JustOS** is my main project, **written entirely in Rust** 🦀 — built from the ground up with a focus on performance, safety and reliability.
+> **[JustOS](https://justos.dev)** is my main project, **written entirely in Rust** 🦀 — built from the ground up with a focus on performance, safety and reliability.
 
 ---
 
 ### 🚀 Current Projects
-- 🦀 **JustOS** → My flagship project, written 100% in Rust.
+- 🦀 **[JustOS](https://justos.dev)** → My flagship project, written 100% in Rust.
 - 🏢 **[ticly](https://www.ticly.it)** → Founder & Developer at my tech company.
-- 🤝 **just x ticly** → Partnership between **just** and **ticly**, two separate companies working together.
+- 🤝 **just x ticly** → Partnership between **[just](https://justapps.it)** and **ticly**, two separate companies working together.
 - 🎥 **YouTube Channel** → Content focused on **gaming**.
 
 ---
